@@ -1,0 +1,26 @@
+<svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="420" rx="40" fill="#3E2723"/>
+
+  <!-- Sol / Aurora -->
+  <path d="M135 155C148 121 177 100 210 100C243 100 272 121 285 155" stroke="#D4AF37" stroke-width="10" stroke-linecap="round"/>
+  <path d="M210 75V45" stroke="#D4AF37" stroke-width="8" stroke-linecap="round"/>
+  <path d="M165 90L150 65" stroke="#D4AF37" stroke-width="8" stroke-linecap="round"/>
+  <path d="M255 90L270 65" stroke="#D4AF37" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Vapor -->
+  <path d="M180 175C160 145 205 140 185 110" stroke="#F5EDE3" stroke-width="7" stroke-linecap="round"/>
+  <path d="M220 175C200 145 245 140 225 110" stroke="#F5EDE3" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Xícara -->
+  <path d="M130 190H265C265 245 235 278 197 278H185C150 278 130 245 130 190Z" fill="#F5EDE3"/>
+  <path d="M265 205H286C306 205 318 218 318 236C318 254 305 266 286 266H254" stroke="#F5EDE3" stroke-width="15" stroke-linecap="round"/>
+  <path d="M120 300H285" stroke="#D4AF37" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Texto -->
+  <text x="210" y="345" text-anchor="middle" fill="#D4AF37" font-size="42" font-family="Georgia, 'Times New Roman', serif" font-weight="700">
+    Café Aurora
+  </text>
+  <text x="210" y="375" text-anchor="middle" fill="#F5EDE3" font-size="16" font-family="Arial, sans-serif" letter-spacing="4">
+    CAFETERIA ARTESANAL
+  </text>
+</svg>
